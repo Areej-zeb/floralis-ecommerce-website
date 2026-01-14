@@ -1,0 +1,87 @@
+/* src/pages/Auth.css */
+
+.auth-page {
+    padding: 50px;
+    max-width: 450px;
+    margin: 60px auto;
+    background-color: #fff0e1; /* Soft peach background */
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    font-family: 'Georgia', serif;
+    text-align: center;
+}
+
+.auth-page h1 {
+    font-size: 32px;
+    color: #d66767;
+    margin-bottom: 25px;
+}
+
+.auth-page p {
+    font-size: 16px;
+    color: #666;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.auth-form label {
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+    text-align: left;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.auth-form input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+    margin-left: 8px;
+}
+
+.auth-form input:focus {
+    outline: none;
+    border-color: #d66767;
+    box-shadow: 0 0 8px rgba(214, 103, 103, 0.3);
+}
+
+.auth-form button {
+    background-color: #d66767;
+    color: #fff;
+    border: none;
+    padding: 15px 0;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.auth-form button:hover {
+    background-color: #b25555;
+    transform: scale(1.03);
+}
+
+.auth-form button:active {
+    transform: scale(0.98);
+}
+
+.auth-page a {
+    color: #d66767;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.auth-page a:hover {
+    color: #a75353;
+}

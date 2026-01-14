@@ -1,0 +1,122 @@
+/* src/pages/ProductPage.css */
+
+.product-page {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    background-color: #f9f4ef;
+    font-family: 'Georgia', serif;
+}
+
+.product-content {
+    display: flex;
+    max-width: 1000px;
+    width: 100%;
+    gap: 40px;
+}
+
+.product-images {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-image {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.thumbnail-images {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.thumbnail-images img {
+    width: 70px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.thumbnail-images img:hover {
+    transform: scale(1.1);
+}
+
+.product-details {
+    flex: 1;
+    color: #5a4231;
+}
+
+.product-details h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.rating {
+    color: #ff8a65;
+    margin-bottom: 20px;
+}
+
+.product-description {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.add-to-cart-button {
+    background-color: #ff8a65;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart-button:hover {
+    background-color: #d66767;
+}
+
+.highlights, .ingredients {
+    margin-top: 30px;
+}
+
+.highlights h3, .ingredients h3 {
+    color: #d66767;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.highlights ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.highlights li {
+    margin-bottom: 5px;
+}
+
+.product-price {
+    font-size: 18px;
+    color: #d66767;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 7px;
+}
+
+.review-button {
+    background-color: #d66767;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.review-button:hover {
+    background-color: #b25555;
+}

@@ -1,0 +1,103 @@
+/* src/pages/ProductCard.css */
+
+.cleanser-page {
+    padding: 40px;
+    text-align: center;
+    background-color: #fff0e1; /* Soft peach background */
+    font-family: 'Georgia', serif;
+}
+
+.cleanser-page h1 {
+    font-size: 36px;
+    color: #d66767;
+    margin-bottom: 30px;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.product-card {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    width: 250px; /* Slightly larger for a modern look */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px); /* Lift on hover */
+    box-shadow: 0 15px 20px rgba(0, 0, 0, 0.2);
+}
+
+.product-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.product-image {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.product-image:hover {
+    transform: scale(1.05); /* Zoom in on hover */
+}
+
+.product-name {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.add-to-cart-button {
+    background-color: #ff8585;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.add-to-cart-button:hover {
+    background-color: #b87a7a;
+    transform: scale(1.05); /* Button grows slightly on hover */
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .product-card {
+        width: 200px; /* Adjust for smaller screens */
+    }
+
+    .add-to-cart-button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}
+.review-button {
+    background-color: #d66767;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.review-button:hover {
+    background-color: #b25555;
+}
