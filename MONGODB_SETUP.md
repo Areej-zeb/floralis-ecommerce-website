@@ -139,7 +139,8 @@ If you prefer not to install MongoDB locally, you can use MongoDB Atlas (free ti
 6. Get your connection string
 7. Update `backend/.env`:
    ```
-   MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/floralis?retryWrites=true&w=majority
+   # Replace <USERNAME>, <PASSWORD>, and <CLUSTER> with your actual credentials
+   MONGODB_URI=mongodb+srv://<USERNAME>:<PASSWORD>@<CLUSTER>.mongodb.net/floralis?retryWrites=true&w=majority
    ```
 
 ## Verify MongoDB Connection
